@@ -1,5 +1,5 @@
 {
-	"geode": "6.0.0-beta.1",
+	"geode": "6.2.0",
 	"gd": {
 		"win": "2.2091",
 		"android": "2.2091",
@@ -8,7 +8,7 @@
 	},
 	"id": "sneefum.polynomial-factorization",
 	"name": "Polynomial Factorization",
-	"version": "v1.0.4",
+	"version": "v1.1.0",
 	"developer": "sneefum",
 	"description": "For when you want to play GD but you have a math test tomorrow",
     "links": {
@@ -18,13 +18,17 @@
 		"url": "https://github.com/sneefum/polynomial-factorization/issues",
 		"info": "If you find any bugs in the mod please report them at our Github issues page!"
 	},
+    "tags": [
+        "gameplay",
+        "joke"
+    ],
     "settings": {
         "polynomial-degree": {
             "name": "Degree",
             "description": "The highest power the polynomial should have. (This is also how many solutions the equation should have, but that doesn't mean it makes it easier!)",
             "type": "int",
             "min": 2,
-            "max": 4,
+            "max": 5,
             "default": 2,
             "control": {
                 "slider": true
@@ -35,7 +39,7 @@
             "description": "How many attempts you can do before the next polynomial appears",
             "type": "int",
             "min": 1,
-            "max": 100,
+            "max": 200,
             "default": 5,
             "control": {
                 "slider": true
